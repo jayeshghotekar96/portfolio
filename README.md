@@ -1,32 +1,70 @@
-# React + TypeScript + Vite
+# Jayesh Ghotekar - Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal portfolio repository! This is a modern, responsive, and highly interactive web portfolio built to showcase my projects, skills, and experience as a Full Stack Developer.
 
-Currently, two official plugins are available:
+![Portfolio Preview](./public/favicon.svg) <!-- Replace with an actual screenshot of the portfolio -->
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+[Visit Portfolio (Insert Live URL here)](#)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+This project is built using modern web technologies:
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+- **Frontend Framework:** React 19 + Vite
+- **Styling:** Tailwind CSS (v4)
+- **Animations:** Framer Motion & TypeAnimation
+- **Icons:** React Icons
+- **Contact Form:** EmailJS
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## ✨ Key Features
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+- **Modern UI/UX:** Premium dark mode aesthetic with glassmorphism effects and custom gradients.
+- **Interactive Animations:** Smooth scroll animations and reveal effects powered by Framer Motion.
+- **Dynamic Hero Section:** Animated typing effect highlighting various tech roles.
+- **Project Showcase:** Detailed project cards with live links and GitHub repository access.
+- **Timeline:** A visual representation of my education and professional journey.
+- **GitHub Stats:** Real-time GitHub contribution graphs and top languages.
+- **Responsive Design:** Completely mobile-friendly layouts that look great on any device.
+
+## 💻 Running Locally
+
+If you'd like to run this project on your local machine, follow these steps:
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/jayeshghotekar96/portfolio.git
+   cd portfolio
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open in browser:**
+   Navigate to `http://localhost:5173` in your web browser.
+
+## 📧 Contact
+
+Feel free to reach out to me for collaborations, freelance work, or internship opportunities!
+
+- **Email:** [jayeshghotekar96@gmail.com](mailto:jayeshghotekar96@gmail.com)
+- **LinkedIn:** [jayeshghotekar96](https://linkedin.com/in/jayeshghotekar96)
+- **GitHub:** [jayeshghotekar96](https://github.com/jayeshghotekar96)
+
+---
+
+*Designed and developed by Jayesh Ghotekar.*
